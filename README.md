@@ -23,8 +23,7 @@
 ## 📌 Featured Repositories
 
 <!-- FEATURED_REPOS_START -->
-- **[mcu-bridge](https://github.com/yann-yee/mcu-bridge)** `C` · ⭐ 1 · 最近提交 `2026-10-08`  
-  No description yet.
+暂无可展示仓库。
 <!-- FEATURED_REPOS_END -->
 
 ---
